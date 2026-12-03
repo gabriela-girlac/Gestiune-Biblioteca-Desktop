@@ -1,6 +1,6 @@
-Gestionarea unei biblioteci
+# Gestionarea unei biblioteci
 
-1. Descrierea proiectului
+## 1. Descrierea proiectului
 
 Proiectul „Gestionarea unei biblioteci” reprezintă o aplicație desktop destinată organizării și gestionării activităților unei biblioteci.
 
